@@ -7,6 +7,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- README: removed `--conda-frontend` and `--cores` from example snakemake commands.
 
 - Generalized the workflow from being hardcoded to *Synechocystis* sp.
   PCC6803 to supporting any organism, using *Nostoc* sp. PCC7120 as the

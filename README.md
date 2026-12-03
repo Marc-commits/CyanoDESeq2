@@ -42,8 +42,8 @@ conda install python==3.12 snakemake
 You can run the pipeline using the axample `airway` dataset via the following command:
 
 ```shell
-snakemake -s snakefile.smk --cores 1 --configfile example_config.yml \
-  --use-conda --conda-frontend conda
+snakemake -s snakefile.smk --configfile example_config.yml \
+  --use-conda
 ```
 
 Note that you need to download the Git repository for that
